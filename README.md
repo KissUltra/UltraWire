@@ -1,7 +1,7 @@
 # UltraWire
 Ultra wire gerbers
 
-Ordering pcbway:
+Ordering pcbway: UltraWire_v1_x4.zip
 
 30x40mm 4 Layers,Thickness:1 mm, Finished copper:3,Surface finish:Immersion gold
 
